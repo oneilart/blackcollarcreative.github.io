@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Collar Creative</title>
+<meta name="claude:search" content="Portfolio website for Black Collar Creative, a Denver design studio. A dark, editorial site with the large headline “Made to be noticed.”, a live Denver clock, a selected work grid of full-bleed project images, an index of all projects, case study pages with image galleries, services, the meaning of the name, and a contact brief. Bold black and white, greyscale only.">
+<meta name="description" content="Black Collar Creative is a Denver design studio for brand identity, signage, packaging and web.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='57'/%3E%3Ccircle cx='60' cy='60' r='45' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='46' cy='46' r='8'/%3E%3Ccircle cx='74' cy='46' r='8'/%3E%3Ccircle cx='46' cy='74' r='8'/%3E%3Ccircle cx='74' cy='74' r='8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#000000;--carbon:#111111;--graphite:#2a2a2a;--steel:#8a8a8a;--ash:#b5b5b2;--fog:#e2e2e0;--paper:#f6f6f4;--d:"Archivo","Arial Narrow",Arial,sans-serif;--g:max(4vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.6 "Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{font-family:var(--d);font-weight:900;font-stretch:72%;line-height:.95;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:62ch}
+.lbl{font-size:13px;color:var(--steel)}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:var(--g)}
+:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+.ct :focus-visible{outline-color:#000}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+.hd.s{background:rgba(0,0,0,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hd .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.hd .logo svg{width:168px;height:auto;color:var(--paper);--bg:var(--ink)}
+.hd nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.hd nav a{padding:10px 14px;font-size:15px;color:var(--ash)}
+.hd nav a:hover{color:var(--paper)}
+.talk{background:var(--paper);color:var(--ink)!important;padding:12px 20px!important;font-weight:600}
+.talk:hover{background:#fff}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,1000px);display:grid;align-content:end;padding:120px var(--g) clamp(32px,5vw,64px);isolation:isolate;max-width:none}
+.hero>*:not(.reel){max-width:1440px;width:100%;margin-inline:auto}
+.reel{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--ink)}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.4s ease,transform 7s linear}
+.reel img.on{opacity:1;transform:scale(1)}
+.reel::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 75% at 50% 40%,transparent 35%,rgba(0,0,0,.6) 100%),linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.1) 28%,rgba(0,0,0,.55) 62%,var(--ink) 100%)}
+.cap{position:absolute;right:var(--g);top:96px;font-size:13px;color:var(--ash);text-align:right}
+.cap a{color:var(--paper);border-bottom:1px solid rgba(246,246,244,.4)}
+.hero .meta{color:var(--fog)}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border-top:1px solid var(--graphite);padding-top:16px;margin-top:clamp(40px,6vw,80px);font-size:14px;color:var(--ash)}
+.meta b{display:block;color:var(--steel);font-weight:400;font-size:13px}
+.hero h1{font-size:clamp(40px,9vw,156px)}
+.hero h1 em{font-style:normal;color:var(--steel)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--g);padding-block:clamp(48px,8vw,120px)}
+.intro p{font-size:clamp(20px,2.2vw,30px);line-height:1.3;max-width:none;color:var(--paper)}
+.intro p span{color:var(--steel)}
+
+/* images */
+.ph{position:relative;overflow:hidden;background:var(--carbon)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .6s}
+.vig::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 50%,transparent 45%,rgba(0,0,0,.55) 100%)}
+.plate{display:grid;place-items:center;padding:8%}
+.plate img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.pl-fog{background:#dcdcd9}.pl-paper{background:var(--paper)}.pl-carbon{background:var(--carbon)}.pl-white{background:#fff}
+
+/* selected work */
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--graphite);margin-bottom:24px}
+.sec-h h2{font-size:clamp(40px,6vw,88px)}
+.sec-h a{color:var(--ash);font-size:15px}
+.sec-h a:hover{color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px) clamp(12px,1.6vw,24px)}
+.w{display:grid;gap:14px}
+.w.full{grid-column:1/-1}
+.w .ph{aspect-ratio:4/3}
+.w.full .ph{aspect-ratio:21/9}
+.w:hover .ph img{transform:scale(1.035)}
+.wm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
+.wm h3{font-size:clamp(26px,2.6vw,38px)}
+.wm .lbl{grid-column:1}
+.wm .go{grid-row:1;grid-column:2;font-size:14px;color:var(--ash);border-bottom:1px solid var(--graphite);padding-bottom:2px}
+.w:hover .go{color:var(--paper);border-color:var(--paper)}
+
+/* index */
+.idx{margin-top:clamp(64px,10vw,140px)}
+.row{display:grid;grid-template-columns:48px minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--graphite);transition:padding .3s,color .3s;color:var(--ash)}
+.row h4{font-size:clamp(24px,2.8vw,40px);color:var(--paper);font-weight:800}
+.row:hover{padding-left:12px}
+.row:hover h4{color:#fff}
+.row span{font-size:14px}
+.peek{position:fixed;z-index:30;width:300px;aspect-ratio:4/3;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .2s,transform .2s;overflow:hidden;background:var(--carbon)}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.peek img{width:100%;height:100%;object-fit:cover}
+
+/* light work gallery */
+.light{background:#fff;color:#000;padding-block:clamp(56px,8vw,120px)}
+.light .sec-h{border-color:#000}
+.light .sec-h a,.light .lbl{color:#666}
+.light .sec-h a:hover{color:#000}
+.light .ph:not(.plate){background:#f1f1ef}
+.light .wm{border-top:1px solid #000;padding-top:12px}
+.light .wm .go{color:#333;border-color:#bbb}
+.light .w:hover .go{color:#000;border-color:#000}
+.light .row{border-color:#e2e2e0;color:#666}
+.light .row h4,.light .row:hover h4{color:#000}
+.light .idx .sec-h{border-color:#000}
+/* name */
+.name{background:var(--ink);color:var(--paper);padding-block:clamp(64px,10vw,140px)}
+.name .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--g);align-items:start}
+.name h2{font-size:clamp(44px,7vw,110px)}
+.name .lbl{color:var(--steel);margin-bottom:16px}
+.collars{display:grid;gap:2px;margin-top:32px}
+.collars div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--graphite)}
+.collars b{font:800 22px/1.1 var(--d);font-stretch:85%}
+.collars span{color:var(--ash);font-size:15px}
+.collars div:last-child b{color:#fff}.collars div:last-child{border-top:2px solid #fff}
+.name p{font-size:18px;color:var(--ash)}
+
+/* services */
+.svc{padding-block:clamp(64px,10vw,140px)}
+.svcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,24px)}
+.sv{display:grid;gap:16px;align-content:start}
+.sv .ph{aspect-ratio:3/4}
+.sv h3{font-size:clamp(26px,2.4vw,34px)}
+.sv p{color:var(--ash);font-size:15px;margin:0}
+.sv ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--graphite);display:grid;gap:4px;font-size:14px;color:var(--steel)}
+
+/* contact */
+.ct{background:#fff;color:var(--ink);padding-block:clamp(64px,10vw,140px)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--g)}
+.ct h2{font-size:clamp(56px,10vw,170px)}
+.ct .mail{display:inline-block;margin-top:24px;font-size:clamp(18px,2vw,26px);border-bottom:1px solid rgba(0,0,0,.35);padding-bottom:4px;overflow-wrap:anywhere}
+.ct .mail:hover{border-color:#000}
+form{display:grid;gap:14px;align-content:start}
+label{display:grid;gap:6px;font-size:13px;color:#555}
+input,select,textarea{font:16px "Inter",sans-serif;color:var(--ink);background:#fff;border:1px solid #bdbdbb;padding:12px 14px;border-radius:0;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+select option{color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+button{font:600 16px "Inter",sans-serif;background:var(--ink);color:#fff;border:0;padding:16px 24px;min-height:52px;cursor:pointer;justify-self:start}
+button:hover{background:#2a2a2a}
+.ok{font-size:14px;color:#555;min-height:1.5em}
+
+/* footer */
+.ft{padding-block:48px 32px}
+.ft .top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:var(--g);padding-bottom:48px;border-bottom:1px solid var(--graphite)}
+.ft svg{width:220px;color:var(--paper);--bg:var(--ink)}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px;color:var(--ash)}
+.ft ul a:hover{color:var(--paper)}
+.ft .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:20px;font-size:13px;color:var(--steel)}
+
+/* case */
+.case{padding-top:72px}
+.cs-hero{height:min(78svh,820px)}.cs-hero .plate{display:flex;align-items:center;justify-content:center;padding:clamp(24px,5vw,64px)}.cs-hero .plate img{max-height:100%;max-width:100%;width:auto;height:auto}.cs-hero .ph{height:100%}
+.cs-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--g);padding-block:clamp(40px,6vw,88px)}
+.cs-head h1{font-size:clamp(52px,8vw,136px)}
+.cs-head .lbl{margin-bottom:16px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 24px;font-size:15px;margin:0 0 24px;padding-bottom:24px;border-bottom:1px solid var(--graphite)}
+.facts dt{color:var(--steel)}.facts dd{margin:0;color:var(--paper)}
+.cs-head p{font-size:18px;color:var(--ash)}
+.gal{columns:2;column-gap:clamp(12px,1.6vw,24px)}
+.gal>div{break-inside:avoid;margin-bottom:clamp(12px,1.6vw,24px)}
+.gal .plate{padding:9%}
+.gal .plate img{max-height:none}
+.gal .ph img{height:auto}
+.next{display:block;margin-top:clamp(64px,10vw,120px);border-top:1px solid var(--graphite);padding-block:40px 0}
+.next h2{font-size:clamp(48px,8vw,120px);transition:color .3s}
+.next:hover h2{color:var(--ash)}
+.back{display:inline-block;margin-top:24px;color:var(--ash);font-size:15px}
+
+[hidden]{display:none!important}
+@media(max-width:960px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .top{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .top>div:first-child{grid-column:1/-1}}
+@media(max-width:760px){
+.hd nav a:not(.talk){display:none}.hd .logo svg{width:140px}
+.meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+.intro,.name .wrap,.ct .wrap,.cs-head{grid-template-columns:minmax(0,1fr)}
+.grid{grid-template-columns:minmax(0,1fr)}.w.full .ph{aspect-ratio:4/3}
+.row{grid-template-columns:32px minmax(0,1fr) auto}.row span:last-child{display:none}
+.gal{columns:1}.two{grid-template-columns:minmax(0,1fr)}
+.cs-hero{height:56svh}
+}
+@media(max-width:480px){.svcs{grid-template-columns:minmax(0,1fr)}.sv .ph{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="btn" viewBox="0 0 120 120"><circle cx="60" cy="60" r="57" fill="currentColor"/><circle cx="60" cy="60" r="45" fill="none" stroke="var(--bg)" stroke-width="4"/><g fill="var(--bg)"><circle cx="46" cy="46" r="8"/><circle cx="74" cy="46" r="8"/><circle cx="46" cy="74" r="8"/><circle cx="74" cy="74" r="8"/></g><path d="M46 46 L74 74 M74 46 L46 74" stroke="var(--bg)" stroke-width="3.5" stroke-linecap="round"/></symbol>
+  <symbol id="hz" viewBox="0 0 420 120"><use href="#btn" width="120" height="120"/><text x="142" y="68" font-size="52" font-weight="900" font-stretch="72%" font-family="Archivo,Arial Narrow,sans-serif" fill="currentColor" textLength="268" lengthAdjust="spacingAndGlyphs">BLACK COLLAR</text><text x="144" y="100" font-size="19" font-weight="300" font-family="Archivo,sans-serif" letter-spacing="10.5" fill="currentColor">CREATIVE</text></symbol>
+</defs></svg>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Black Collar Creative, home"><svg viewBox="0 0 420 120"><use href="#hz"/></svg></a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#studio">Studio</a><a href="#services">Services</a><a class="talk" href="#contact">Let's talk</a></nav>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="reel" id="reel" aria-hidden="true"></div>
+    <p class="cap" id="cap"></p>
+    <h1>Made to be<br>noticed.</h1>
+    <div class="meta">
+      <div><b>Studio</b>Black Collar Creative</div>
+      <div><b>Practice</b>Identity, signage, packaging, web</div>
+      <div><b>Location</b>Denver, Colorado · 39.74°N 104.99°W</div>
+      <div><b>Local time</b><span id="clock">Mountain Time</span></div>
+    </div>
+  </section>
+
+  <section class="wrap intro">
+    <span class="lbl">About the studio</span>
+    <p>Black Collar Creative is a design company based in Denver, Colorado. <span>We create brand identities, signage, packaging, advertising and websites for businesses and communities across the state, from shopping centers and car washes to breweries and historic towns.</span></p>
+  </section>
+
+  <section class="light" id="work"><div class="wrap">
+    <div class="sec-h"><h2>Selected work</h2><a href="#all">All projects [15]</a></div>
+    <div class="grid" id="sel"></div>
+
+    <div class="idx" id="all">
+      <div class="sec-h"><h2>All projects</h2><span class="lbl" id="cnt"></span></div>
+      <div id="rows"></div>
+    </div>
+  </div></section>
+
+  <section class="name" id="studio">
+    <div class="wrap">
+      <div><p class="lbl">Why "black collar"</p><h2>The third collar.</h2></div>
+      <div>
+        <p>The black collar started with coal miners and oil workers, people whose work left a mark on their clothes. Later it moved to the creative class: artists, designers and makers who wore black to hide the ink and paint, and to keep the attention on the work instead of themselves.</p>
+        <p>That's the idea behind this studio. Hands-on, practical and delivered on time, with the work doing the talking.</p>
+        <div class="collars">
+          <div><b>White collar</b><span>The office: planning, managing, meetings.</span></div>
+          <div><b>Blue collar</b><span>The trade: building, fixing, getting it done.</span></div>
+          <div><b>Black collar</b><span>The creative class: both at once. Thinking it through, then making it by hand.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap svc" id="services">
+    <div class="sec-h"><h2>Services</h2></div>
+    <div class="svcs" id="svcs"></div>
+  </section>
+
+  <section class="ct" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Let's talk.</h2>
+        <p style="margin-top:24px;font-size:18px;color:#444">New brand, new sign, new site, or something in between. Tell us what you're working on.</p>
+        <a class="mail" href="mailto:blackcollarcreative@gmail.com">blackcollarcreative@gmail.com</a>
+      </div>
+      <form id="brief" novalidate>
+        <div class="two">
+          <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+          <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="two">
+          <label>Company<input id="f-co" name="company" autocomplete="organization"></label>
+          <label>What do you need?<select id="f-svc" name="service"><option>Brand identity</option><option>Signage and environmental</option><option>Packaging and print</option><option>Website</option><option>Something else</option></select></label>
+        </div>
+        <label>Tell us about the project<textarea id="f-msg" name="message"></textarea></label>
+        <button type="submit">Send the brief</button>
+        <p class="ok" id="ok" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<main id="case" class="case" hidden></main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="top">
+      <div><svg viewBox="0 0 420 120" aria-label="Black Collar Creative"><use href="#hz"/></svg></div>
+      <div><p class="lbl">Studio</p><ul><li><a href="#work">Work</a></li><li><a href="#studio">The name</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><p class="lbl">Services</p><ul><li>Brand identity</li><li>Signage</li><li>Packaging</li><li>Web</li></ul></div>
+      <div><p class="lbl">Elsewhere</p><ul><li><a href="https://www.behance.net/ONeilArt">Behance</a></li><li><a href="mailto:blackcollarcreative@gmail.com">Email</a></li></ul></div>
+    </div>
+    <div class="bot"><span>© 2026 Black Collar Creative</span><span>Denver, Colorado</span></div>
+  </div>
+</footer>
+
+<div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+
+<script>
+{
+/* image kinds: p = photo (cover, vignette), g = graphic (on a plate) */
+const P=[
+ {s:"flatiron-crossing",n:"FlatIron Crossing",ind:"Retail",svc:"Environmental graphics, signage",
+  cover:["FlatironCrossing3.jpg","p","50% 45%"],
+  d:"Large-format wall graphics, pole banners and sidewalk signs for The Village at FlatIron Crossing, promoting dinner and a movie at the AMC and the restaurants around it.",
+  g:[["FlatironCrossing2.jpg","p"],["FlatironCrossing4.jpg","p"],["FlatironCrossing1.jpg","p"],["FlatironCrossing7.jpg","p"],["FlatironCrossing5.jpg","p"],["FlatironCrossing8.jpg","p"],["FlatironCrossing6.jpg","p"],["FlatironCrossingLogo.jpg","g","white"]]},
+ {s:"denver-jarts",n:"Denver Jarts Tournament",ind:"Events",svc:"Event identity, apparel, posters",
+  cover:["jarts-08-jaws.jpg","f","50% 14%"],hero:["jarts-08-jaws.jpg","g","carbon"],
+  d:"Every year of the Denver lawn dart tournament gets its own identity, each one a riff on a pop culture icon, from Jaws and NASA to Star Wars and the Masters. The work runs across shirts, posters, flyers and the Jart Club marks.",
+  g:[["jarts-12-shirt.jpg","g","white"],["jarts-12-official.jpg","g","carbon"],["jarts-17-counselor.jpg","g","carbon"],["jarts-16-shirts.jpg","g","carbon"],["jarts-18-masters.jpg","g","carbon"],["jarts-09.jpg","g","carbon"],["jarts-15-shirt.jpg","g","white"],["jarts-15-patent.jpg","g","carbon"],["jarts-jartguard.jpg","g","white"],["jarts-06-shirts.jpg","g","white"],["jarts-04.jpg","g","carbon"],["jarts-jartstrooper.jpg","g","white"],["jarts-03.jpg","g","white"],["jarts-10.jpg","g","carbon"],["jarts-flyer-2011.jpg","g","carbon"],["jarts-missile-logo.jpg","g","white"]]},
+ {s:"airecraft",n:"Airecraft Cocktail Lounge",ind:"Hospitality",svc:"Logo, concept branding",
+  cover:["airecraft-logo-script.jpg","g","white"],
+  d:"Concept identity for Airecraft, a proposed aviation-themed cocktail lounge. The logo explored two directions, a hand-lettered script and a condensed block wordmark, each topped with a line drawing of a vintage plane.",
+  g:[["airecraft-logo-script.jpg","g","white"],["airecraft-logo-block.jpg","g","white"],["airecraft-logo-script-2.jpg","g","white"],["airecraft-logo-block-2.jpg","g","white"]]},
+ {s:"glo-car-wash",n:"The Glo Car Wash",ind:"Automotive",svc:"Billboards, kiosk screens, menu boards, print",
+  cover:["glo-kiosk-monthly.jpg","f","50% 50%"],
+  d:"A long-running body of work for The Glo car wash: billboards, a 36 by 96 inch menu board, the touchscreen pay station that walks drivers through washes and monthly plans, window graphics, ads with a sense of humor, and even branded dash wipes.",
+  g:[["glo-billboard-monthly.jpg","g","carbon"],["glo-billboard-64th.jpg","g","carbon"],["glo-kiosk-select.jpg","g","carbon"],["glo-kiosk-monthly.jpg","g","carbon"],["glo-kiosk-options.jpg","g","carbon"],["glo-kiosk-payment.jpg","g","carbon"],["glo-menu.jpg","g","fog"],["glo-window-vacuums.jpg","g","carbon"],["GloWash3.jpg","g","carbon"],["glo-billboard-vacuums.jpg","g","carbon"],["GloWash1.jpg","g","carbon"],["GloWash2.jpg","g","carbon"],["glo-dashwipe.jpg","g","white"]]},
+ {s:"simply-framed",n:"Simply Framed",ind:"E-commerce",svc:"Web design, UX, campaigns",
+  cover:["SimplyFramed4.jpg","g","fog"],
+  d:"An online custom framing shop that walks customers step by step from art size to frame style, mat and hanging hardware, plus newsletter giveaways and a shoppable Instagram feed.",
+  g:[["SimplyFramed1.jpg","p"],["SimplyFramed5.jpg","g","fog"],["SimplyFramed2.jpg","g","white"],["SimplyFramed3.jpg","g","white"],["SimplyFramed14.jpg","g","white"],["SimplyFramed13.jpg","g","white"],["SimplyFramed8.jpg","g","white"],["SimplyFramed6.jpg","g","white"],["SimplyFramed7.jpg","g","fog"],["SimplyFramed12.jpg","g","white"]]},
+ {s:"olde-town-arvada",n:"Olde Town Arvada",c:"Olde Town Arvada",ind:"Civic",svc:"Wayfinding, signage",
+  cover:["oldetown-mockup.jpg","p","50% 55%"],
+  d:"A proposed directional sign for the Olde Town Arvada district, pointing visitors to shopping and dining. The package covered the sign face, its dimensions and how it mounts to the pole.",
+  g:[["oldetown-mockup.jpg","p"],["oldetown-sign.jpg","g","white"],["oldetown-mounting.jpg","g","white"]]},
+ {s:"espos-gelato",n:"Espo's Gelato",ind:"Food and beverage",svc:"Packaging, advertising",
+  cover:["Espos2.jpg","g","paper"],
+  d:"Pint labels and point-of-sale ads for an all natural gelato brand, sold in pints and sandwiches at Whole Foods, King Soopers, City Market and Safeway.",
+  g:[["Espos1.jpg","g","white"],["Espos2.jpg","g","white"],["Espos3.jpg","g","carbon"],["Espos4.jpg","g","carbon"]]},
+ {s:"golf-westminster",n:"Golf Westminster",ind:"Recreation",svc:"Advertising, print",
+  cover:["Westmoor4.jpg","p","50% 60%"],
+  d:"Print ads and promotions for Golf Westminster's courses, The Heritage at Westmoor and Legacy Ridge, built around big, quiet photos of the courses themselves.",
+  g:[["Westmoor1.jpg","p"],["Westmoor4.jpg","p"],["Westmoor3.jpg","g","white"],["Westmoor2.jpg","g","carbon"]]},
+ {s:"arvada-tavern",n:"Arvada Tavern",ind:"Hospitality",svc:"Logo development, window graphics",
+  cover:["ArvadaTavern1.jpg","g","white"],
+  d:"Logo exploration for a neighborhood tavern in Arvada, a dozen takes on a classic framed wordmark from art deco to old-west script, plus a window graphic for The Arvada Kitchen.",
+  g:[["ArvadaTavern1.jpg","g","white"],["arvada-kitchen-window.jpg","g","carbon"]]},
+ {s:"georgetown",n:"Georgetown, Colorado",c:"Georgetown, Colorado",ind:"Civic",svc:"Logo",
+  cover:["georgetown-logo.jpg","g","white"],
+  d:"A logo for the town of Georgetown, Colorado, pairing a historic tower with a bold framed wordmark and the town's 1859 founding date.",
+  g:[["georgetown-logo.jpg","g","white"]]},
+ {s:"tivoli",n:"Tivoli Brewing",c:"Tivoli Brewing",ind:"Food and beverage",svc:"Logo, one-color mark",
+  cover:["tivoli-mark.jpg","g","white"],
+  d:"A one-color mark for Tivoli's German-style Helles lager, wrapping the script wordmark and a mountain range in the line \u201cTaste the history of Colorado.\u201d",
+  g:[["tivoli-mark.jpg","g","white"]]},
+ {s:"guardian-urgent-care",n:"Guardian Urgent Care",ind:"Healthcare",svc:"Web banners",
+  cover:["GuardianUrgentCare1.jpg","p","30% 50%"],
+  d:"Web banners for a walk-in urgent care, built on warm patient photography and one clear message: walk-ins welcome, most insurances accepted.",
+  g:[["GuardianUrgentCare1.jpg","g","white"],["GuardianUrgentCare3.jpg","g","white"],["GuardianUrgentCare2.jpg","g","white"]]},
+ {s:"barrett-jackson",n:"Barrett-Jackson",ind:"Automotive",svc:"Print, spec sheets",
+  cover:["BarrettJackson1.jpg","g","fog"],
+  d:"Spec sheets for collector cars crossing the block at Barrett-Jackson, including the 2008 Concept 'Cuda and its convertible sibling.",
+  g:[["BarrettJackson1.jpg","g","fog"],["BarrettJackson2.jpg","g","fog"]]},
+ {s:"arista-place",n:"Arista Place",ind:"Real estate",svc:"Signage",
+  cover:["AristaPlace1.jpg","g","fog"],
+  d:"Leasing signage for retail space at Arista Place in Broomfield, mixing lifestyle photography with a bold shop and dine message.",
+  g:[["AristaPlace1.jpg","g","fog"]]},
+ {s:"coffee-world",n:"Coffee World",ind:"Food and beverage",svc:"Menu boards",
+  cover:["CoffeeWorld.jpg","g","fog"],
+  d:"A full set of menu boards for a coffee shop, with drinks, sizes and prices organized for reading at a glance from the line.",
+  g:[["CoffeeWorld.jpg","g","fog"]]}
+];
+const FEAT=[["flatiron-crossing",1],["denver-jarts",0],["glo-car-wash",0],["olde-town-arvada",1],["simply-framed",0],["airecraft",0]];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const by=Object.fromEntries(P.map(p=>[p.s,p]));
+const pic=([f,k,x],alt,lazy=true)=>k==="p"||k==="f"
+  ?`<div class="ph${k==="p"?" vig":""}"><img src="img/${f}" alt="${esc(alt)}" ${x&&x.includes("%")?`style="object-position:${x}"`:""} ${lazy?'loading="lazy"':""}></div>`
+  :`<div class="ph plate pl-${x||"carbon"}"><img src="img/${f}" alt="${esc(alt)}" ${lazy?'loading="lazy"':""}></div>`;
+
+document.getElementById("sel").innerHTML=FEAT.map(([s,full])=>{const p=by[s];return `
+  <a class="w${full?" full":""}" href="#${p.s}">${pic(p.cover,p.n,false)}
+    <div class="wm"><h3>${esc(p.n)}</h3><span class="lbl">${esc(p.ind)} · ${esc(p.svc)}</span><span class="go">View case</span></div></a>`}).join("");
+document.getElementById("rows").innerHTML=P.map((p,i)=>`<a class="row" href="#${p.s}" data-img="${esc(p.cover[0])}"><span>${String(i+1).padStart(2,"0")}</span><h4>${esc(p.n)}</h4><span>${esc(p.ind)}</span><span>${esc(p.svc)}</span></a>`).join("");
+document.getElementById("cnt").textContent=P.length+" projects";
+
+const SV=[
+ ["Brand identity","Logos and the systems around them, built to work in one color and at any size.",["Logo design","Brand guidelines","Naming support","Stationery"],["ArvadaTavern1.jpg","g","white"]],
+ ["Signage and environmental","Graphics that hold up at building scale, from wall wraps to pole banners.",["Wall graphics","Banners","Wayfinding","Leasing signs"],["FlatironCrossing5.jpg","p","50% 50%"]],
+ ["Packaging and print","Labels, cartons and print that stand out on a shelf or a counter.",["Packaging","Labels","Menu boards","Posters"],["Espos1.jpg","g","white"]],
+ ["Web and digital","Clean, fast sites and campaigns that make it easy to buy or get in touch.",["Websites","E-commerce","Web banners","Social"],["SimplyFramed5.jpg","g","fog"]]];
+document.getElementById("svcs").innerHTML=SV.map(([t,d,l,im])=>`<div class="sv">${pic(im,t)}<h3>${esc(t)}</h3><p>${esc(d)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+
+/* case pages */
+const home=document.getElementById("home"),cs=document.getElementById("case");
+function caseHTML(p){
+  const i=P.indexOf(p),nx=P[(i+1)%P.length];
+  const hero=p.hero||(p.cover[1]==="p"?p.cover:(p.g.find(g=>g[1]==="p")||p.cover));
+  return `<div class="cs-hero">${pic(hero[1]==="g"&&hero[2]==="white"?[hero[0],"g","fog"]:hero,p.n,false)}</div>
+  <div class="wrap">
+    <div class="cs-head">
+      <div><p class="lbl">Case study ${String(i+1).padStart(2,"0")} of ${P.length}</p><h1>${esc(p.n)}</h1><a class="back" href="#work">Back to all work</a></div>
+      <div><dl class="facts">${p.c?`<dt>Client</dt><dd>${esc(p.c)}</dd>`:""}<dt>Industry</dt><dd>${esc(p.ind)}</dd><dt>Services</dt><dd>${esc(p.svc)}</dd><dt>Studio</dt><dd>Black Collar Creative</dd></dl><p>${esc(p.d)}</p></div>
+    </div>
+    <div class="gal">${p.g.map(g=>`<div>${pic(g[1]==="p"?[g[0],"p"]:g,p.n)}</div>`).join("")}</div>
+    <a class="next" href="#${nx.s}"><p class="lbl">Next project</p><h2>${esc(nx.n)}</h2></a>
+  </div>`;
+}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1)),p=by[h];
+  if(p){cs.innerHTML=caseHTML(p);cs.hidden=false;home.hidden=true;scrollTo(0,0);document.title=p.n+" · Black Collar Creative"}
+  else{const was=!home.hidden;cs.hidden=true;home.hidden=false;document.title="Black Collar Creative";
+    const t=h&&document.getElementById(h);if(t)requestAnimationFrame(()=>t.scrollIntoView());else if(!was||!h)scrollTo(0,0)}
+}
+addEventListener("hashchange",route);route();
+
+/* hero reel */
+const RL=[["FlatironCrossing3.jpg","flatiron-crossing","50% 45%"],["FlatironCrossing2.jpg","flatiron-crossing","50% 50%"],["FlatironCrossing6.jpg","flatiron-crossing","50% 50%"],["FlatironCrossing5.jpg","flatiron-crossing","50% 60%"]];
+const reel=document.getElementById("reel"),cap=document.getElementById("cap");
+reel.innerHTML=RL.map(([f,,x],i)=>`<img src="img/${f}" alt="" style="object-position:${x}" ${i?'loading="lazy"':""}>`).join("");
+const ims=[...reel.children];let ri=0;
+const show=i=>{ims.forEach((m,j)=>m.classList.toggle("on",j===i));const p=by[RL[i][1]];cap.innerHTML=`Now showing <a href="#${p.s}">${esc(p.n)}</a>`};
+show(0);
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{if(!home.hidden&&!document.hidden){ri=(ri+1)%ims.length;show(ri)}},5500);
+
+/* header + clock */
+const hd=document.getElementById("hd");
+const onS=()=>hd.classList.toggle("s",scrollY>40);addEventListener("scroll",onS,{passive:true});onS();
+const ck=document.getElementById("clock");
+const tick=()=>{try{ck.textContent=new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",hour:"numeric",minute:"2-digit"}).format(new Date())+" MT"}catch(e){}};
+tick();setInterval(tick,15000);
+
+/* hover preview on the project index */
+const pk=document.getElementById("peek"),pi=pk.querySelector("img");
+if(matchMedia("(pointer:fine)").matches){
+  document.getElementById("rows").addEventListener("pointermove",e=>{const r=e.target.closest(".row");if(!r){pk.classList.remove("on");return}
+    const src="img/"+r.dataset.img;if(!pi.src.endsWith(src))pi.src=src;pk.style.left=e.clientX+"px";pk.style.top=e.clientY+"px";pk.classList.add("on")});
+  document.getElementById("rows").addEventListener("pointerleave",()=>pk.classList.remove("on"));
+}
+
+/* brief form: opens an email with the brief filled in */
+document.getElementById("brief").addEventListener("submit",e=>{
+  e.preventDefault();const v=id=>document.getElementById(id).value.trim();const ok=document.getElementById("ok");
+  if(!v("f-name")||!v("f-email")){ok.textContent="Please add your name and email.";return}
+  const body=`Name: ${v("f-name")}\nEmail: ${v("f-email")}\nCompany: ${v("f-co")}\nService: ${v("f-svc")}\n\n${v("f-msg")}`;
+  location.href="mailto:blackcollarcreative@gmail.com?subject="+encodeURIComponent("Project brief from "+v("f-name"))+"&body="+encodeURIComponent(body);
+  ok.textContent="Your email app should open with the brief filled in. If it doesn't, write to blackcollarcreative@gmail.com.";
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
